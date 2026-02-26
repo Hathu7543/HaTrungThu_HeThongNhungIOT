@@ -1,0 +1,7 @@
+16:59:22 **** Incremental Build of configuration Debug for project Bai10_LaptrinhthuvienAPIschoSPI ****
+make -j16 all 
+arm-none-eabi-size   Bai10_LaptrinhthuvienAPIschoSPI.elf 
+   text	   data	    bss	    dec	    hex	filename
+    928	      8	   1568	   2504	    9c8	Bai10_LaptrinhthuvienAPIschoSPI.elf
+Finished building: default.size.stdout
+ 
